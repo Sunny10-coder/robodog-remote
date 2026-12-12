@@ -6,7 +6,8 @@ plugins {
 
 android {
     namespace = "com.sabi.robodog_remote"
-    compileSdk = flutter.compileSdkVersion
+    // permission_handler_android needs Android SDK 37 to compile against.
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
