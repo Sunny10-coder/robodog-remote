@@ -1,0 +1,30 @@
+{
+  "_readme": "Replace every PLACEHOLDER value with what you record from Rapidpower (see README, 'Fill in the protocol'). Bytes are hex, separated by spaces.",
+  "placeholder": true,
+  "deviceNameKeywords": [],
+  "serviceUuid": "0000ffe0-0000-1000-8000-00805f9b34fb",
+  "writeCharacteristicUuid": "0000ffe1-0000-1000-8000-00805f9b34fb",
+  "notifyCharacteristicUuid": "",
+  "writeWithoutResponse": true,
+  "repeatIntervalMs": 50,
+  "commands": {
+    "stop":       "AA 00 00 55",
+    "forward":    "AA 01 01 55",
+    "back":       "AA 01 02 55",
+    "turnLeft":   "AA 01 03 55",
+    "turnRight":  "AA 01 04 55",
+    "swim":       "AA 01 05 55",
+    "sit":        "AA 02 01 55",
+    "greet":      "AA 02 02 55",
+    "lieDown":    "AA 02 03 55",
+    "actCute":    "AA 02 04 55",
+    "shoot":      "AA 02 05 55",
+    "bless":      "AA 02 06 55",
+    "ai":         "AA 02 07 55",
+    "pee":        "AA 02 08 55",
+    "somersault": "AA 02 09 55",
+    "patrol":     "AA 02 0A 55",
+    "kungFu":     "AA 02 0B 55",
+    "pushUps":    "AA 02 0C 55"
+  }
+}
