@@ -10,9 +10,10 @@
 
 ## Safety
 
-- [ ] A held move still stops when the joystick is released
-- [ ] A dropped connection still cancels the repeat
+- [ ] Releasing the joystick still sends one stop packet
+- [ ] A dropped connection still cancels the repeat and sends nothing else
 - [ ] An unrecognised voice phrase still sends stop
+- [ ] A trick still cancels the repeat and sends the trick once, with no stop packet before it
 - [ ] If `assets/protocol.json` changed: `stop` is still defined, and `placeholder` is still `true` unless these bytes were captured from Rapidpower
 
 ## Notes

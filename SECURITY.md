@@ -16,4 +16,4 @@ Report vulnerabilities privately with [GitHub private vulnerability reporting](h
 
 Please do not open a public issue for a security report.
 
-This app sends movement commands to a physical robot. A bug that can keep the robot moving after the joystick is released, after the link drops, or after an unrecognised voice command should be reported in private the same way.
+This app sends movement commands to a physical robot. Report in private a bug that keeps sending movement after the joystick is released, after the link reports disconnected, or after an unrecognised voice phrase. A dropped link does not send a stop packet; the app only stops transmitting.

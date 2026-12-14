@@ -39,7 +39,7 @@ Open a pull request against `main` and fill in [`.github/PULL_REQUEST_TEMPLATE.m
 
 Codex does a first-pass review of every pull request before the maintainer does. That pass should look hardest at two places:
 
-- The drive loop in `lib/control/drive_controller.dart`. A move that is held must stop when the joystick is released, when the link drops, and when a voice phrase is not recognised.
+- The drive loop in `lib/control/drive_controller.dart`. Releasing the joystick, or an unrecognised voice phrase, must send one stop packet. A dropped link must cancel the repeat and send nothing else. A trick must cancel the repeat and send the trick once, with no stop packet before it.
 - `assets/protocol.json`. It must still define `stop`. `placeholder` must stay `true` until the bytes are really from Rapidpower. A change that only renames an action has to stay in sync with `RobotAction` in `lib/protocol/robot_action.dart`.
 
 The maintainer reviews after that pass.

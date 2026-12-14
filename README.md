@@ -22,7 +22,7 @@ The bytes in [`assets/protocol.json`](assets/protocol.json) are still placeholde
 - Dark theme (teal seed) and separate portrait and landscape layouts.
 - A banner on the control screen while `protocol.json` is still marked as a placeholder.
 
-Releasing the joystick, losing the connection, tapping a trick, or saying something unrecognised all stop the robot.
+Releasing the joystick sends one stop packet and ends the repeat. The STOP button, the word "stop", and an unrecognised phrase do the same. Tapping a trick ends the repeat and sends that trick once, with no stop packet before it. A dropped connection ends the repeat and sends nothing further, because the link is already down. Whether the robot then stops on its own has not been tried: the command bytes are still placeholders, and the repeat exists because many of these toys keep moving only while commands keep arriving.
 
 ## Tech stack
 
@@ -110,7 +110,8 @@ lib/
   link/ble_link.dart            Bluetooth LE (flutter_blue_plus)
   link/demo_link.dart           fake robot for demo mode and tests
   control/drive_controller.dart repeats moves while held, stop on release,
-                                stops on disconnect, no overlapping writes
+                                repeat ends on disconnect or a trick,
+                                no overlapping writes
   control/joystick_mapper.dart  joystick position -> forward/back/left/right
   voice/voice_parser.dart       "sit down", "go back", "stop" -> action
   ui/connect_screen.dart        permissions, scan, connect, demo
