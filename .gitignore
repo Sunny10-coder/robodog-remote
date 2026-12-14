@@ -43,6 +43,15 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+/android/app/build/
+
+# Environment files and signing material
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
 
 # Widget Preview related
 .widget_preview/
